@@ -351,6 +351,28 @@ export const syllabuses = [
     ]
   },
   {
+    id: "python-full-stack",
+    title: "Python Full Stack Development",
+    subtitle: "Complete Syllabus",
+    description: "Build production-ready web applications with Python, Django, React, APIs, and databases.",
+    icon: "Terminal",
+    image: "/assets/Python Full Stack Development Syllabus.png",
+    modules: [
+       { id: "m1", title: "WEB & PROGRAMMING FUNDAMENTALS", category: "foundation", topics: ["How the Web Works", "Client–Server Architecture", "HTTP & HTTPS Basics", "HTML5 Semantic Elements", "CSS3 Fundamentals", "Responsive Design", "Git & GitHub Basics"] },
+       { id: "m2", title: "PYTHON FUNDAMENTALS", category: "foundation", topics: ["Python Setup & Virtual Environments", "Variables & Data Types", "Operators & Expressions", "Conditional Statements", "Loops", "Strings & Regular Expressions", "Lists, Tuples, Sets & Dictionaries", "Functions, Lambda & Comprehensions", "Modules & Packages", "File Handling", "Exception Handling"] },
+       { id: "m3", title: "OBJECT-ORIENTED PYTHON", category: "foundation", topics: ["Classes & Objects", "Constructors", "Instance & Class Variables", "Inheritance", "Polymorphism", "Encapsulation", "Abstraction", "Magic Methods", "Decorators", "Generators & Iterators"] },
+       { id: "m4", title: "FRONTEND DEVELOPMENT", category: "core", topics: ["Modern HTML & CSS", "JavaScript Essentials", "DOM Manipulation", "Events & Form Validation", "ES6+ Features", "Async JavaScript & Fetch API", "React Setup & Components", "JSX, Props & State", "Hooks (useState, useEffect)", "React Router", "API Integration"] },
+       { id: "m5", title: "DJANGO WEB DEVELOPMENT", category: "core", topics: ["Django Setup & Project Structure", "Apps, URLs & Views", "Templates & Template Inheritance", "Static & Media Files", "Forms & Validation", "Django Admin", "Class-Based Views", "Authentication & Permissions", "Middleware", "Signals & Background Tasks"] },
+       { id: "m6", title: "DJANGO REST APIS", category: "core", topics: ["REST Architecture", "Django REST Framework", "Serializers & ViewSets", "Routers & URL Patterns", "CRUD APIs", "Authentication with JWT", "Permissions & Throttling", "Filtering, Search & Pagination", "API Documentation", "Testing APIs with Postman"] },
+       { id: "m7", title: "DATABASES & ORM", category: "core", topics: ["Relational Database Concepts", "SQL Fundamentals", "MySQL / PostgreSQL Setup", "Django Models & Migrations", "QuerySets & ORM", "Relationships (One-to-One, One-to-Many, Many-to-Many)", "Indexes & Constraints", "Transactions", "Database Design", "MongoDB Basics (Optional)"] },
+       { id: "m8", title: "FULL STACK INTEGRATION", category: "advanced", topics: ["Connecting React with Django APIs", "CORS Configuration", "Authentication Flow", "Protected Routes", "CRUD Application Integration", "File & Image Uploads", "Environment Variables", "State Management Basics", "Error Handling", "Building a Complete Full Stack Application"] },
+       { id: "m9", title: "TESTING, SECURITY & BEST PRACTICES", category: "advanced", topics: ["Unit & Integration Testing", "Django Test Framework", "Frontend Testing Basics", "Input Validation", "CSRF & XSS Protection", "Secure Password Handling", "CORS & Security Headers", "Logging & Monitoring", "Clean Project Structure", "Code Review Best Practices"] },
+       { id: "m10", title: "DEPLOYMENT & DEVOPS", category: "advanced", topics: ["Linux & Server Basics", "Production Settings", "Gunicorn & Nginx", "Docker Fundamentals", "PostgreSQL in Production", "CI/CD Basics", "Deploying Frontend", "Deploying Django API", "Cloud Platforms (AWS / Render / Railway)", "Domain, SSL & Environment Configuration"] },
+       { id: "m11", title: "REAL-WORLD PROJECTS", category: "practical", topics: ["Portfolio Website", "Blog Application", "Task Management System", "E-commerce Platform", "Learning Management System", "Job Portal", "REST API Project", "End-to-End React + Django Project"] },
+       { id: "m12", title: "CAREER & INDUSTRY SKILLS", category: "practical", topics: ["GitHub Portfolio", "Technical Documentation", "Agile & Scrum Basics", "Debugging & Problem Solving", "Resume & Interview Preparation", "Python Full Stack Coding Practice", "Deployment Portfolio", "Capstone Project Presentation"] }
+    ]
+  },
+  {
     id: "ai-automation",
     title: "AI Automation",
     subtitle: "Complete Syllabus",

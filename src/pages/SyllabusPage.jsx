@@ -1,8 +1,8 @@
 import { useState, useMemo, useCallback, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { ReactFlow, Controls, Background, useNodesState, useEdgesState, addEdge, MarkerType, useReactFlow, ReactFlowProvider } from '@xyflow/react';
+import { ReactFlow, Background, useNodesState, useEdgesState, MarkerType, useReactFlow, ReactFlowProvider } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
-import { ArrowLeft, Search, ZoomIn, ZoomOut, Maximize, X, Image as ImageIcon, ChevronRight, Menu, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, Search, ZoomIn, ZoomOut, Maximize, X, Image as ImageIcon, Menu, CheckCircle2 } from 'lucide-react';
 import clsx from 'clsx';
 import { syllabuses } from '../data/syllabusData';
 import RoadmapNode from '../components/RoadmapNode';
@@ -13,7 +13,6 @@ const nodeTypes = {
 
 function LayoutFlow({ syllabus, activeModuleId, onModuleSelect }) {
   const { fitView, zoomIn, zoomOut } = useReactFlow();
-  const [isFullscreen, setIsFullscreen] = useState(false);
   const [nodes, setNodes, onNodesChange] = useNodesState([]);
   const [edges, setEdges, onEdgesChange] = useEdgesState([]);
 
@@ -89,12 +88,10 @@ function LayoutFlow({ syllabus, activeModuleId, onModuleSelect }) {
       if (elem.requestFullscreen) {
         elem.requestFullscreen();
       }
-      setIsFullscreen(true);
     } else {
       if (document.exitFullscreen) {
         document.exitFullscreen();
       }
-      setIsFullscreen(false);
     }
   };
 
@@ -143,6 +140,17 @@ export default function SyllabusPage() {
   const [showImageModal, setShowImageModal] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
 
+  const activeModule = syllabus?.modules.find(m => m.id === activeModuleId);
+  const normalizedModuleSearch = searchTerm.trim().toLowerCase();
+  const filteredModules = useMemo(() => {
+    const modules = syllabus?.modules || [];
+    if (!normalizedModuleSearch) return modules;
+    return modules.filter(module =>
+      module.title.toLowerCase().includes(normalizedModuleSearch) ||
+      module.topics.some(topic => topic.toLowerCase().includes(normalizedModuleSearch))
+    );
+  }, [normalizedModuleSearch, syllabus]);
+
   useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth >= 1024) {
@@ -158,11 +166,9 @@ export default function SyllabusPage() {
     return <div className="p-12 text-center text-xl text-white">Syllabus not found. <Link to="/" className="text-red-400 underline">Go home</Link></div>;
   }
 
-  const activeModule = syllabus.modules.find(m => m.id === activeModuleId);
-
   let displayedTopics = activeModule?.topics || [];
-  if (searchTerm && activeModule) {
-    displayedTopics = activeModule.topics.filter(t => t.toLowerCase().includes(searchTerm.toLowerCase()));
+  if (normalizedModuleSearch && activeModule) {
+    displayedTopics = activeModule.topics.filter(t => t.toLowerCase().includes(normalizedModuleSearch));
   }
 
   const customScrollbarClass = "[&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-thumb]:bg-white/20 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-track]:bg-transparent hover:[&::-webkit-scrollbar-thumb]:bg-white/30 transition-colors";
@@ -245,14 +251,16 @@ export default function SyllabusPage() {
                 <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-400 group-focus-within:text-red-400 transition-colors" />
                 <input 
                   type="text" 
-                  placeholder="Search modules..." 
+                  placeholder="Search modules or topics..." 
+                  value={searchTerm}
+                  onChange={(e) => setSearchTerm(e.target.value)}
                   className="w-full pl-10 pr-4 py-2 sm:py-2.5 bg-black/40 border border-white/10 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium focus:outline-none focus:border-red-500/50 focus:ring-1 focus:ring-red-500/50 transition-all placeholder-gray-500 text-white shadow-inner"
                 />
               </div>
             </div>
             
             <div className={`flex-1 overflow-y-auto p-3 sm:p-4 space-y-1 sm:space-y-1.5 ${customScrollbarClass}`}>
-              {syllabus.modules.map((m, i) => (
+              {filteredModules.map((m) => (
                 <button
                   key={m.id}
                   onClick={() => {
@@ -276,7 +284,7 @@ export default function SyllabusPage() {
                       ? "bg-red-500 border-red-400 text-white shadow-[0_0_15px_rgba(239,68,68,0.5)]" 
                       : "bg-black/40 border-white/10 text-gray-400 group-hover:text-white"
                   )}>
-                    {i + 1}
+                    {syllabus.modules.findIndex(module => module.id === m.id) + 1}
                   </div>
                   <div className="flex-1 min-w-0 mt-0.5">
                     <div className={clsx(
@@ -287,6 +295,13 @@ export default function SyllabusPage() {
                   </div>
                 </button>
               ))}
+              {filteredModules.length === 0 && (
+                <div className="px-3 py-10 text-center text-gray-500">
+                  <Search size={28} className="mx-auto mb-3 opacity-30" />
+                  <p className="text-sm font-semibold text-gray-300">No matching modules</p>
+                  <p className="mt-1 text-xs">Try a module name or topic.</p>
+                </div>
+              )}
             </div>
           </div>
 
