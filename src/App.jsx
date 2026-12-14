@@ -29,8 +29,8 @@ function Layout({ children }) {
         }`}>
           <div className="container mx-auto px-4 lg:px-6 flex items-center justify-between">
             <a href="/" className="text-2xl font-black flex items-center gap-3 transition-transform hover:scale-105 active:scale-95 group">
-              <img src="/assets/logo.png" alt="D Anmol Academy Logo" className={`object-contain rounded-xl transition-all duration-300 ${isScrolled ? 'w-10 h-10' : 'w-12 h-12'}`} />
-              <span className="tracking-tight drop-shadow-sm"><span className="text-red-400">D Anmol</span> Academy</span>
+              <img src="/assets/logo.png" alt="Syllabus logo" className={`object-contain rounded-xl transition-all duration-300 ${isScrolled ? 'w-10 h-10' : 'w-12 h-12'}`} />
+              <span className="tracking-tight drop-shadow-sm text-red-400">Syllabus</span>
             </a>
           </div>
         </header>
@@ -42,7 +42,7 @@ function Layout({ children }) {
       
       {!isSyllabusPage && (
         <footer className="bg-charcoal-900 text-white p-6 text-center text-sm shrink-0">
-          <p>© {new Date().getFullYear()} D Anmol Academy. All rights reserved.</p>
+          <p>© 2025 Syllabus. All rights reserved.</p>
         </footer>
       )}
     </div>

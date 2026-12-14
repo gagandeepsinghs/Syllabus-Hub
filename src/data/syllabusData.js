@@ -392,6 +392,28 @@ export const syllabuses = [
     ]
   },
   {
+    id: "web-development",
+    title: "Web Development",
+    subtitle: "Complete Syllabus",
+    description: "Learn web fundamentals, frontend and backend development step by step.",
+    icon: "Terminal",
+    image: "/assets/Web Development Complete Syllabus Infographic.png",
+    modules: [
+      { id: "m1", title: "WEB FUNDAMENTALS & INTRODUCTION", category: "foundation", topics: ["What Is Web Development?", "How Websites Work", "Internet Fundamentals", "Types of Websites", "Static vs Dynamic Websites", "Frontend vs Backend", "Development Setup (VS Code, Browser Extensions)"] },
+      { id: "m2", title: "HTML (STRUCTURE)", category: "foundation", topics: ["HTML Basics & Syntax", "Tags, Elements & Attributes", "Headings, Paragraphs, Links", "Images, Lists & Tables", "Forms & Form Elements", "Semantic HTML (header, nav, article, section)", "HTML Best Practices"] },
+      { id: "m3", title: "CSS (STYLING)", category: "foundation", topics: ["CSS Basics & Selectors", "Colors, Fonts & Text Styling", "Box Model (Margin, Padding, Border)", "Flexbox & CSS Grid", "Positioning (Static, Relative, Absolute, Fixed, Sticky)", "Pseudo-Classes & Pseudo-Elements", "Responsive Design & Media Queries", "CSS Animations & Transitions", "CSS Best Practices"] },
+      { id: "m4", title: "JAVASCRIPT (INTERACTIVITY)", category: "foundation", topics: ["JavaScript Basics & Setup", "Variables, Data Types & Operators", "Control Flow (If, Else, Switch)", "Loops (for, while, for...of)", "Functions (Declaration, Expression)", "Arrays & Objects", "DOM Manipulation", "Events & Event Handling", "ES6+ Features (let/const, Arrow Functions, Destructuring)"] },
+      { id: "m5", title: "BOOTSTRAP (RESPONSIVE UI)", category: "core", topics: ["Bootstrap Introduction & Setup", "Grid System & Layout", "Components (Navbar, Buttons, Cards, Modals, Forms)", "Utilities & Responsive Design"] },
+      { id: "m6", title: "FRONTEND PROJECTS", category: "core", topics: ["Landing Page (Business / Portfolio)", "Responsive Website (Multi-page)", "Form with Validation", "UI Clone (E-commerce / Netflix / Amazon)", "YouTube or Frontend Clone", "Convert Figma Design to Code"] },
+      { id: "m7", title: "BACKEND DEVELOPMENT (BASICS)", category: "core", topics: ["Introduction to Backend & Servers", "Node.js Fundamentals", "Express.js Basics", "Routing (GET, POST, PUT, DELETE)", "Working with Request & Response", "Middleware & Authentication", "Introduction to REST APIs"] },
+      { id: "m8", title: "DATABASE (MYSQL / MONGODB)", category: "core", topics: ["Introduction to Databases", "SQL Basics (CRUD)", "MySQL (Setup, Tables, Queries, Relations)", "MongoDB Basics (Collections, Documents)", "Working with Data in Backend", "Database with Node.js"] },
+      { id: "m9", title: "FULL STACK INTEGRATION", category: "advanced", topics: ["Connecting Frontend with Backend", "User Authentication (Login / Signup)", "CRUD Application (User / Product / Blog)", "Form Validation & API Testing", "Session & JWT Authentication", "Role-Based Access & Deployment"] },
+      { id: "m10", title: "ADVANCED TOPICS & DEVELOPMENT", category: "advanced", topics: ["Version Control with Git & GitHub", "Environment Variables (.env)", "Project Structure & Folder Setup", "Frontend Deployment (Vercel / Netlify)", "Docker & Hosting Basics", "Performance Optimization"] },
+      { id: "m11", title: "REAL-WORLD PROJECTS", category: "practical", topics: ["Personal Portfolio Website", "Blog / News Website (Full Stack)", "Task Manager / To-Do App", "E-commerce Website (Basic)", "Student Management System", "Custom / Advanced Web Application"] },
+      { id: "m12", title: "CAREER & NEXT STEPS", category: "practical", topics: ["Building a Developer Portfolio", "Resume & GitHub Profile Setup", "Working on Real Projects", "Freelancing & Client Projects", "Open-Source Contributions", "Interview Preparation"] }
+    ]
+  },
+  {
     id: "full-stack",
     title: "Full Stack Development",
     subtitle: "Complete Syllabus",
