@@ -456,5 +456,28 @@ export const syllabuses = [
        { id: "m11", title: "SOFT SKILLS FOR HR PROFESSIONALS", category: "practical", topics: ["Communication & Interpersonal Skills", "Interviewing & Active Listening", "Conflict Resolution", "Negotiation & Influencing", "Time & Priority Management", "Emotional Intelligence (EQ)", "Professional Etiquette & Leadership"] },
        { id: "m12", title: "HR TECHNOLOGY & FUTURE TRENDS", category: "practical", topics: ["Introduction to HR Technology (HR Tech)", "HRMS / HRIS (Zoho, Keka, GreytHR, etc.)", "Automation in HR (Recruitment, Payroll)", "AI in HR (Resume Screening, Chatbots, etc.)", "People Analytics & Predictive HR", "Remote & Hybrid Workforce Management", "Future Trends in HR (AI, DEI, Well-being)"] }
     ]
+  },
+  {
+    id: "cybersecurity",
+    title: "Cybersecurity",
+    subtitle: "Complete Syllabus",
+    description: "Learn to protect systems, networks, applications, and data from cyber threats.",
+    icon: "ShieldCheck",
+    image: "/assets/Cybersecurity Course Syllabus Infographic.png",
+    modules: [
+      { id: "m1", title: "CYBERSECURITY FUNDAMENTALS", category: "foundation", topics: ["What Is Cybersecurity?", "Types of Cybersecurity", "Cyber Threats & Attackers", "CIA Triad (Confidentiality, Integrity, Availability)", "Security Policies & Best Practices"] },
+      { id: "m2", title: "NETWORKING ESSENTIALS FOR SECURITY", category: "foundation", topics: ["Networking Basics (TCP/IP, IP, Ports)", "Network Models (OSI & TCP/IP)", "Network Devices (Router, Switch, Firewall)", "Network Security & Vulnerabilities", "Hands-on: Traffic Analysis with Wireshark"] },
+      { id: "m3", title: "OPERATING SYSTEM SECURITY", category: "foundation", topics: ["Linux Security Basics (Kali/Parrot)", "Windows Security Fundamentals", "User Accounts & Permissions", "System Hardening", "Patch Management", "File & Permission Security"] },
+      { id: "m4", title: "ETHICAL HACKING & PENETRATION TESTING", category: "core", topics: ["Introduction to Ethical Hacking", "Phases of Penetration Testing", "Reconnaissance (Recon)", "Information Gathering (OSINT)", "Scanning & Enumeration", "Exploitation Basics (Metasploit)", "Post-Exploitation & Reporting"] },
+      { id: "m5", title: "WEB APPLICATION SECURITY", category: "core", topics: ["Web Application Basics", "OWASP Top 10 Vulnerabilities", "SQL Injection, XSS, CSRF", "Using Burp Suite for Web Testing", "Identifying & Exploiting Web Vulnerabilities", "Secure Coding Practices"] },
+      { id: "m6", title: "MALWARE & THREAT ANALYSIS", category: "core", topics: ["What Is Malware? (Types & Behavior)", "Malware Analysis (Static & Dynamic)", "Using Sandboxes & Analysis Tools", "Ransomware, Spyware & Trojans", "VirusTotal & Threat Intelligence", "Hands-on Malware Analysis Lab"] },
+      { id: "m7", title: "SECURITY MONITORING & INCIDENT RESPONSE", category: "advanced", topics: ["Security Monitoring & Log Analysis", "SIEM Basics (Splunk)", "Detecting & Responding to Attacks", "Incident Response Lifecycle", "Creating Incident Response Reports"] },
+      { id: "m8", title: "CLOUD & INFRASTRUCTURE SECURITY", category: "advanced", topics: ["Cloud Security Basics (AWS / Azure)", "Securing Cloud Resources", "Identity & Access Management (IAM)", "Network & Firewall Security in Cloud", "Container & DevOps Security (Docker Basics)"] },
+      { id: "m9", title: "GOVERNANCE, RISK & COMPLIANCE (GRC)", category: "advanced", topics: ["Security Policies & Frameworks", "Risk Assessment & Risk Management", "Compliance Standards (ISO 27001, NIST, GDPR Basics)", "Security Audits & Reporting"] },
+      { id: "m10", title: "HANDS-ON LABS & REAL-WORLD PROJECTS", category: "practical", topics: ["Network Scanning & Reconnaissance", "Vulnerability Assessment & Exploitation", "Web Application Penetration Testing", "System Hardening (Linux / Windows)", "Build a Home Lab (Virtual Environment)", "Real-World Case Studies & CTF Challenges"] },
+      { id: "m11", title: "CYBERSECURITY JOBS & ROLES", category: "practical", topics: ["Cybersecurity Analyst", "- Monitor threats, investigate security incidents, assess vulnerabilities, and recommend fixes.", "Ethical Hacker / Penetration Tester", "- Perform authorized penetration tests, identify weaknesses, exploit vulnerabilities safely, and report remediation steps.", "SOC Analyst", "- Monitor SIEM alerts, triage incidents, analyze logs, and escalate threats to the incident response team.", "Security Engineer", "- Design and implement security controls, secure infrastructure, automate defenses, and maintain security tools.", "Network Security Engineer", "- Protect network infrastructure with firewalls, VPNs, IDS/IPS, segmentation, and secure network configurations.", "Information Security Analyst", "- Develop security policies, manage risk, conduct audits, ensure compliance, and educate employees."] },
+      { id: "m12", title: "CAREER PREPARATION & NEXT STEPS", category: "practical", topics: ["Resume & Portfolio for Cybersecurity", "Building a GitHub Security Lab", "Certification Roadmap (CompTIA Security+, CEH, CySA+, CISSP)", "Interview Preparation", "Salary & Career Growth"] },
+      { id: "m13", title: "EMERGING TOPICS (ADVANCED)", category: "advanced", topics: ["AI in Cybersecurity", "Threat Intelligence & Hunting", "Zero Trust & Modern Security", "IoT & OT Security", "Future Cyber Threats & Trends"] }
+    ]
   }
 ];

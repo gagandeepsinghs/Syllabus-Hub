@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, ArrowRight, BrainCircuit, Cpu, PieChart, ScatterChart, Terminal, Bot, Sparkles, Megaphone, Briefcase } from 'lucide-react';
+import { Search, ArrowRight, BrainCircuit, Cpu, PieChart, ScatterChart, Terminal, Bot, Sparkles, Megaphone, Briefcase, ShieldCheck } from 'lucide-react';
 import { syllabuses } from '../data/syllabusData';
 
 const iconMap = {
@@ -12,7 +12,8 @@ const iconMap = {
   Bot,
   Sparkles,
   Megaphone,
-  Briefcase
+  Briefcase,
+  ShieldCheck
 };
 
 export default function Home() {
