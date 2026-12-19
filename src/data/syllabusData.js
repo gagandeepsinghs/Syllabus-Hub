@@ -373,6 +373,91 @@ export const syllabuses = [
     ]
   },
   {
+    id: "dsa",
+    title: "Data Structures & Algorithms",
+    subtitle: "Python, C, C++ & Java",
+    description: "Master DSA concepts with language-specific subjects for Python, C, C++, and Java.",
+    icon: "Cpu",
+    modules: [
+      {
+        id: "m1",
+        title: "DSA WITH PYTHON",
+        category: "foundation",
+        topics: [
+          "Python Syntax & Collections",
+          "Big-O Time & Space Complexity",
+          "Lists, Tuples & Dictionaries",
+          "Stacks & Queues",
+          "Linked Lists",
+          "Recursion & Backtracking",
+          "Trees & Binary Search Trees",
+          "Graphs & Graph Traversals",
+          "Heaps & Priority Queues",
+          "Sorting & Searching",
+          "Dynamic Programming",
+          "Greedy Algorithms"
+        ]
+      },
+      {
+        id: "m2",
+        title: "DSA WITH C",
+        category: "core",
+        topics: [
+          "C Pointers & Memory Management",
+          "Arrays & Strings",
+          "Structures & Unions",
+          "Dynamic Memory Allocation",
+          "Stacks & Queues",
+          "Singly & Doubly Linked Lists",
+          "Recursion",
+          "Trees & Binary Search Trees",
+          "Graphs & Traversals",
+          "Heap & Priority Queue",
+          "Sorting & Searching",
+          "Hashing & Hash Tables"
+        ]
+      },
+      {
+        id: "m3",
+        title: "DSA WITH C++",
+        category: "advanced",
+        topics: [
+          "C++ STL Containers",
+          "Vectors, Lists & Deques",
+          "Stacks, Queues & Priority Queues",
+          "Maps, Sets & Unordered Containers",
+          "Linked Lists",
+          "Recursion & Divide and Conquer",
+          "Binary Trees & Binary Search Trees",
+          "Heaps & Trie",
+          "Graphs & Shortest Paths",
+          "Sorting & Searching",
+          "Dynamic Programming",
+          "Greedy & Backtracking"
+        ]
+      },
+      {
+        id: "m4",
+        title: "DSA WITH JAVA",
+        category: "practical",
+        topics: [
+          "Java Collections Framework",
+          "Arrays & Strings",
+          "ArrayList, LinkedList & Stack",
+          "Queue & PriorityQueue",
+          "HashMap & HashSet",
+          "Recursion & Backtracking",
+          "Trees & Binary Search Trees",
+          "Heap & Trie",
+          "Graphs & Traversals",
+          "Sorting & Searching",
+          "Dynamic Programming",
+          "Greedy Algorithms"
+        ]
+      }
+    ]
+  },
+  {
     id: "ai-automation",
     title: "AI Automation",
     subtitle: "Complete Syllabus",

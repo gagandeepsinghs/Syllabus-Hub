@@ -214,12 +214,14 @@ export default function SyllabusPage() {
               </select>
             </div>
             
-            <button 
-              onClick={() => setShowImageModal(true)}
-              className="flex items-center gap-1.5 sm:gap-2 bg-red-600/80 hover:bg-red-500 text-white px-3 sm:px-5 py-2 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-bold transition-all shadow-[0_0_15px_rgba(220,38,38,0.3)] hover:shadow-[0_0_25px_rgba(220,38,38,0.5)] active:scale-95 border border-red-400/30"
-            >
-              <ImageIcon size={16} /> <span className="hidden sm:inline">Original</span>
-            </button>
+            {syllabus.image && (
+              <button 
+                onClick={() => setShowImageModal(true)}
+                className="flex items-center gap-1.5 sm:gap-2 bg-red-600/80 hover:bg-red-500 text-white px-3 sm:px-5 py-2 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-bold transition-all shadow-[0_0_15px_rgba(220,38,38,0.3)] hover:shadow-[0_0_25px_rgba(220,38,38,0.5)] active:scale-95 border border-red-400/30"
+              >
+                <ImageIcon size={16} /> <span className="hidden sm:inline">Original</span>
+              </button>
+            )}
           </div>
         </header>
 
